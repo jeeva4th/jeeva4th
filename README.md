@@ -1,132 +1,46 @@
 <div align="center">
-
-<img src="./header.svg" alt="Jeeva — Software Engineer &amp; AI Architect" width="100%" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-jeeva4th-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22)](https://github.com/jeeva4th)
-[![Email](https://img.shields.io/badge/Email-christal4jeeva%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335&labelColor=161b22)](mailto:christal4jeeva@gmail.com)
-
-# I build autonomous AI systems that ship.
-
-**LangGraph orchestration · FastAPI backends · Private mobile PWA · Human-in-the-loop governance**
-
+  <img src="./header.svg" alt="Jeeva — Software & AI Systems" width="100%" />
 </div>
+
+<p align="center">
+  <a href="https://github.com/jeeva4th">GitHub</a>
+  &nbsp;&middot;&nbsp;
+  <a href="mailto:christal4jeeva@gmail.com">christal4jeeva@gmail.com</a>
+</p>
 
 ---
 
-### What I do
+### About
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>🤖 Agentic Systems</h3>
-      Deterministic StateGraph routing across specialised departments — Video, Web, QA, Debugger.
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>⚡ Full-Stack</h3>
-      Resilient FastAPI backends, real-time streaming, and responsive PWAs with voice dictation.
-    </td>
-    <td width="34%" align="center" valign="top">
-      <h3>🎬 Media Studio</h3>
-      Multi-layer canvas editing and FFmpeg pipelines — aspect-ratio conversion, RMS loudness, scene detection.
-    </td>
-  </tr>
-</table>
+I build backend services, multi-agent workflows, and automated developer tools. Most of my work sits at the intersection of **Python**, **TypeScript**, and **LLM orchestration**—turning complex, multi-step processes into deterministic software with clean APIs and human-in-the-loop controls.
+
+Currently focused on local and cloud agent systems, real-time trading/data automation, and programmable media pipelines.
 
 ---
 
-### 🛠️ Stack
+### Selected Work
 
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=python,ts,js,react,fastapi,docker,git,github,vite,postgres,nodejs&theme=dark)](https://skillicons.dev)
-
-**Python · TypeScript · JavaScript · React · FastAPI · Docker · Git · Vite · PostgreSQL · Node.js**
-
-*Also: LangGraph, LangChain, Gemini, Groq, Ollama, Pydantic, Pytest, SSE / WebSockets, FFmpeg, yt-dlp, Edge-TTS, Render, Cloudflare Tunnels*
-
-</div>
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| **[ai-organization](https://github.com/jeeva4th/ai-organization)** | Multi-agent orchestrator using LangGraph StateGraphs and FastAPI, paired with a mobile PWA, approval gates, and an FFmpeg media pipeline. Verified with 69 automated Pytest suites. | `Python` `LangGraph` `FastAPI` `React` `FFmpeg` |
+| **[theia](https://github.com/jeeva4th/theia)** | Exploration of Eclipse Theia's extensible IDE architecture, Language Server Protocol (LSP) integration, and workspace virtualization. | `TypeScript` `Electron` `Node.js` `LSP` |
+| **[Project-V1](https://github.com/jeeva4th/Project-V1)** | Modular scaffolding and automation workflows for creator tooling and rapid prototyping. | `Systems` `Automation` |
+| **[Notes](https://github.com/jeeva4th/Notes)** | Engineering reference notes covering Git internals, branching strategies, and CS fundamentals. | `Git` `Documentation` |
 
 ---
 
-### 🔬 How it fits together
+### Stack
 
-```mermaid
-flowchart LR
-    subgraph Client ["Client & Edge"]
-        PWA["Mobile PWA & Touch Canvas"]
-        CLI["Developer CLI & Terminals"]
-    end
-    subgraph Gateway ["Gateway & API Core"]
-        FastAPI["FastAPI / Uvicorn Engine"]
-        Security["Human Auth & Governance Gate"]
-    end
-    subgraph Intelligence ["Agentic Orchestration"]
-        LangGraph["LangGraph StateGraph"]
-        Router["Multi-Model Intelligent Routing"]
-    end
-    subgraph Providers ["Inference & Systems"]
-        Gemini["Google Gemini Flash"]
-        Groq["DeepSeek R1 / Llama 70B"]
-        Local["Local Ollama (RTX GPU)"]
-        FFmpeg["FFmpeg Media Core"]
-    end
-    Client --> Gateway
-    Gateway --> Intelligence
-    Intelligence --> Providers
-    Providers -.-> Gateway
-    Gateway --> Client
-    classDef darkBox fill:#0d1117,stroke:#30363d,stroke-width:1px,color:#c9d1d9;
-    classDef accentBox fill:#161b22,stroke:#ff2a5f,stroke-width:1.5px,color:#ffffff;
-    class Client,Gateway,Providers darkBox;
-    class Intelligence accentBox;
-```
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` `TypeScript` `JavaScript` `SQL` `PowerShell` |
+| **AI & Agents** | `LangGraph` `LangChain` `Gemini` `Ollama` `OpenAI` `Groq` |
+| **Backend** | `FastAPI` `Uvicorn` `Pydantic` `SQLite` `PostgreSQL` `Pytest` |
+| **Frontend & Media** | `React` `Vite` `HTML5 Canvas` `PWA` `FFmpeg` |
+| **Infrastructure** | `Docker` `Cloudflare Tunnels` `Render` `Git` |
 
 ---
 
-### 🚀 Featured work
-
-<div align="center">
-
-#### 🏛️ Personal AI Organization — *private repo*
-
-**Zero-cost, private multi-agent operational ecosystem.**
-LangGraph StateGraph routing · Private mobile PWA with voice dictation &amp; live execution stream · Pro Studio Core with FFmpeg video pipeline · 1-tap founder authorisation gate · **69/69 Pytest suites passing**
-
-`Python 3.14` `LangGraph` `FastAPI` `React / PWA` `FFmpeg` `Docker`
-
-</div>
-
-<div align="center">
-
-[![Project-V1](https://github-readme-stats.vercel.app/api/pin/?username=jeeva4th&repo=Project-V1&theme=dark&title_color=ff2a5f&text_color=c9d1d9&icon_color=ff2a5f&bg_color=0d1117&border_color=21262d)](https://github.com/jeeva4th/Project-V1)
-[![Notes](https://github-readme-stats.vercel.app/api/pin/?username=jeeva4th&repo=Notes&theme=dark&title_color=ff2a5f&text_color=c9d1d9&icon_color=ff2a5f&bg_color=0d1117&border_color=21262d)](https://github.com/jeeva4th/Notes)
-
-*Also exploring: [Eclipse Theia](https://theia-ide.org/) — cloud &amp; desktop IDE frameworks, LSP, and workspace virtualisation.*
-
-</div>
-
----
-
-### 📊 Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jeeva4th&show_icons=true&theme=transparent&title_color=ff2a5f&text_color=c9d1d9&icon_color=ff2a5f&bg_color=0d1117&border_color=21262d&hide_border=false" alt="Jeeva's GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeeva4th&layout=compact&theme=transparent&title_color=ff2a5f&text_color=c9d1d9&bg_color=0d1117&border_color=21262d&hide_border=false" alt="Top Languages" width="49%" />
-  <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jeeva4th&theme=transparent&background=0d1117&ring=ff2a5f&fire=ff2a5f&currStreakLabel=ff2a5f&border=21262d&stroke=21262d&dates=c9d1d9" alt="GitHub Streak" width="100%" />
-</div>
-
----
-
-### 🌐 Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-jeeva4th-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22)](https://github.com/jeeva4th)
-[![Email](https://img.shields.io/badge/Email-christal4jeeva%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335&labelColor=161b22)](mailto:christal4jeeva@gmail.com)
-
-<br />
-
-**Built with an obsession for clean architectures, autonomous intelligence, and high-performance software engineering.**
-
-</div>
+<p align="center">
+  <sub>Open to collaborating on backend systems, agentic tooling, and developer infrastructure &mdash; <a href="mailto:christal4jeeva@gmail.com">get in touch</a>.</sub>
+</p>
